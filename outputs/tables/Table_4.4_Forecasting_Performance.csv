@@ -1,0 +1,17 @@
+﻿Brand,Forecasting model,MAE,RMSE,MASE
+Volkswagen,Seasonal Naïve,"3,242.0","3,820.3",0.4
+Volkswagen,SARIMA,"3,313.9","4,735.0",0.4
+Volkswagen,Random Forest,"3,431.2","5,031.4",0.4
+Volkswagen,XGBoost,"3,368.0","4,789.9",0.4
+BMW,Seasonal Naïve,"1,227.8","1,838.1",0.4
+BMW,SARIMA,"1,234.8","1,808.8",0.4
+BMW,Random Forest,"2,005.8","2,485.1",0.6
+BMW,XGBoost,"2,017.9","2,355.4",0.6
+Mercedes-Benz,Seasonal Naïve,"1,486.5","1,537.0",0.3
+Mercedes-Benz,SARIMA,"1,221.2","1,559.5",0.2
+Mercedes-Benz,Random Forest,"2,403.2","2,711.7",0.4
+Mercedes-Benz,XGBoost,"2,321.5","2,743.7",0.4
+Audi,Seasonal Naïve,"1,974.9","2,554.0",0.4
+Audi,SARIMA,"2,086.7","2,758.7",0.5
+Audi,Random Forest,"1,682.3","2,166.5",0.4
+Audi,XGBoost,"1,787.7","2,267.5",0.4

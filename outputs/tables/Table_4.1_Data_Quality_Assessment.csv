@@ -1,0 +1,11 @@
+﻿Data quality parameter,Result
+Original records,"29,020"
+Original variables,37
+Duplicate records,0
+Analytical key duplicates,0
+Missing registration counts,0
+Negative registration counts,0
+Missing reporting months,0
+Distinct automotive brands,78
+Distinct model-series labels,548
+Unique brand-model combinations,630
